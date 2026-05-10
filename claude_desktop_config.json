@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "todo-server": {
+      "command": "python",
+      "args": ["C:\\Users\\rohit\\Desktop\\mcp_todo\\todo_mcp_server_stdio.py"]
+    }
+  },
+  "preferences": {
+    "coworkScheduledTasksEnabled": false,
+    "ccdScheduledTasksEnabled": false,
+    "sidebarMode": "chat",
+    "coworkWebSearchEnabled": true,
+    "floatingAtollActive": true
+  }
+}
